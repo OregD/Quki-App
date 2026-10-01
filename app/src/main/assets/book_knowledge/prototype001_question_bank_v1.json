@@ -1,0 +1,5821 @@
+{
+  "metadata": {
+    "bookTitle": "Bahasa Indonesia: Aku Bisa! untuk SD/MI Kelas I (Edisi Revisi)",
+    "bookSourceId": "BI-G1-AKUBISA-REV",
+    "publisher": "Kementerian Pendidikan, Kebudayaan, Riset, dan Teknologi",
+    "totalChapters": 8,
+    "totalQuestions": 160,
+    "questionsPerChapter": 20,
+    "version": "1.1.0"
+  },
+  "questions": [
+    {
+      "questionId": "BI-G1-CH01-Q01",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Suara petir terdengar sangat...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Suara petir menggelegar sehingga terdengar sangat keras.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "2-15",
+        "activityReference": "Bunyi keras dan pelan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Keras",
+          "Pelan",
+          "Sunyi",
+          "Merdu"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q02",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Manakah suara yang terdengar pelan?",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Bisikan menghasilkan suara yang pelan.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "15-15",
+        "activityReference": "Bunyi pelan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Orang berbisik",
+          "Klakson mobil",
+          "Suara petir",
+          "Suara sirine"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q03",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Kucing bersuara...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Suara tiruan kucing adalah meong.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "12-14",
+        "activityReference": "Bunyi binatang",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Meong",
+          "Kukuruyuk",
+          "Mbeee",
+          "Gukguk"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q04",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Suara bola jatuh ke air adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Benda jatuh ke air berbunyi byur.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "3-7",
+        "activityReference": "Cerita Bola Boni",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Byur",
+          "Prok prok",
+          "Din din",
+          "Krik krik"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q05",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Nama benda 'buku' diawali dengan huruf...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'buku' diawali huruf B.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "8-10",
+        "activityReference": "Abjad dan huruf B",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "B",
+          "C",
+          "D",
+          "K"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q06",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Suku kata pertama dari kata 'baju' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'baju' diawali suku kata ba-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "17-20",
+        "activityReference": "Suku kata ba-bi-bu-be-bo",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "ba",
+          "bi",
+          "bu",
+          "bo"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q07",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Suku kata pertama dari kata 'bola' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'bola' diawali suku kata bo-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "17-20",
+        "activityReference": "Suku kata ba-bi-bu-be-bo",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "bo",
+          "be",
+          "ba",
+          "bi"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q08",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Tokoh yang mencari bola birunya dalam cerita Bab 1 bernama...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Tokoh utama cerita Bab 1 adalah Boni.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "3-7",
+        "activityReference": "Cerita Bola Boni",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Boni",
+          "Caca",
+          "Dilo",
+          "Bayu"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q09",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Warna bola milik Boni adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Bola Boni berwarna biru.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "3-7",
+        "activityReference": "Cerita Bola Boni",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Biru",
+          "Merah",
+          "Hijau",
+          "Kuning"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q10",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Manakah huruf B kapital (besar)?",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Huruf 'B' adalah bentuk B kapital.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "8-10",
+        "activityReference": "Huruf B/b",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "B",
+          "b",
+          "d",
+          "p"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q11",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Bunyi jam dinding 'tik-tik-tik' termasuk bunyi yang...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Detak jam dinding tergolong bunyi pelan.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "12-15",
+        "activityReference": "Bunyi di sekitar",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Pelan",
+          "Keras",
+          "Menggelegar",
+          "Bising"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q12",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Suku kata 'bi-' terdapat pada kata...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'biru' diawali dengan suku kata bi-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "17-20",
+        "activityReference": "Suku kata ba-bi-bu-be-bo",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Biru",
+          "Boni",
+          "Batu",
+          "Baju"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q13",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Kata 'bebek' diawali dengan suku kata...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'bebek' diawali suku kata be-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "17-20",
+        "activityReference": "Suku kata ba-bi-bu-be-bo",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "be",
+          "ba",
+          "bu",
+          "bo"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q14",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Bunyi klakson mobil 'tin-tin!' berguna untuk...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Klakson kendaraan berguna memberi tanda peringatan.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "12-15",
+        "activityReference": "Bunyi kendaraan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Memberi tanda peringatan",
+          "Menidurkan bayi",
+          "Memanggil hujan",
+          "Menyiram bunga"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q15",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Saat berkenalan dengan teman baru, kita menyebutkan...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Saat berkenalan kita menyebutkan nama diri.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "11-11",
+        "activityReference": "Kartu nama dan perkenalan",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Nama",
+          "Umur kucing",
+          "Makanan tetangga",
+          "Warna baju"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q16",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Suara anak berbisik menghasilkan bunyi yang...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Berbisik adalah berbicara dengan suara pelan.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "15-15",
+        "activityReference": "Bunyi keras dan pelan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Pelan",
+          "Keras",
+          "Sangat bising",
+          "Nyaring"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q17",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP02",
+      "questionType": "SHORT_ANSWER",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Tuliskan suku kata pertama dari kata 'batu'!",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'batu' diawali suku kata ba-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "17-20",
+        "activityReference": "Suku kata ba-bi-bu-be-bo",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "accepted": [
+          "ba",
+          "Ba",
+          "BA"
+        ]
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q18",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP02",
+      "questionType": "TRACE_LETTER",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Tebalkan huruf B kapital di lembar latihanmu.",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Latihan menulis tegak teguh huruf B.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "8-10",
+        "activityReference": "Menulis huruf B",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "evaluationStatus": "MANUAL_GRADING_REQUIRED"
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q19",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP02",
+      "questionType": "ORAL_RESPONSE",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Sebutkan dua benda di sekitarmu yang diawali dengan huruf b!",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Menyebutkan kosakata diawali huruf b.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "17-20",
+        "activityReference": "Membaca dan berbicara",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "evaluationStatus": "MANUAL_GRADING_REQUIRED"
+      }
+    },
+    {
+      "questionId": "BI-G1-CH01-Q20",
+      "chapterId": "BI-G1-CH01",
+      "chapterNumber": 1,
+      "blueprintObjectiveId": "BO-1",
+      "objectiveId": "LO-BI1-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH01",
+        "text": "Manakah kelompok kata yang semuanya diawali huruf B?",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Batu, Baju, dan Bola semuanya diawali huruf B.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH01",
+        "printedPageRange": "17-20",
+        "activityReference": "Kosakata huruf B",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Batu, Baju, Bola",
+          "Cangkir, Hidung, Kaki",
+          "Meja, Pintu, Rumah",
+          "Kura-kura, Kelinci, Kuda"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q01",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Tempat bermain layang-layang yang aman adalah di...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Lapangan terbuka aman dari bahaya kendaraan dan listrik.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "42-42",
+        "activityReference": "Tempat bermain aman",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Lapangan terbuka",
+          "Jalan raya",
+          "Atap rumah",
+          "Dekat rel kereta"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q02",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Kegiatan bermain yang TIDAK aman adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Bermain dekat kompor berbahaya karena api panas.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "33-42",
+        "activityReference": "Bermain aman",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Bermain dekat kompor menyala",
+          "Bermain ayunan di taman",
+          "Bermain kelereng di teras",
+          "Bermain lego di kamar"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q03",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Kalimat 'Hati-hati!' diakhiri dengan tanda...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kalimat peringatan menggunakan tanda seru (!).",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "35-37",
+        "activityReference": "Tanda baca seru",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Seru (!)",
+          "Titik (.)",
+          "Tanya (?)",
+          "Koma (,)"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q04",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Kalimat 'Siapa namamu?' diakhiri dengan tanda...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kalimat pertanyaan menggunakan tanda tanya (?).",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "35-37",
+        "activityReference": "Tanda baca tanya",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Tanya (?)",
+          "Seru (!)",
+          "Titik (.)",
+          "Koma (,)"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q05",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Kata 'hidung' diawali dengan huruf...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'hidung' diawali huruf H.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "38-41",
+        "activityReference": "Huruf H/h",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "H",
+          "C",
+          "B",
+          "M"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q06",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Suku kata pertama dari kata 'hari' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'hari' diawali suku kata ha-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "38-41",
+        "activityReference": "Suku kata ha-hi-hu-he-ho",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "ha",
+          "hi",
+          "hu",
+          "he"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q07",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Suku kata pertama dari kata 'cacing' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'cacing' diawali suku kata ca-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "42-47",
+        "activityReference": "Suku kata ca-ci-cu-ce-co",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "ca",
+          "ci",
+          "cu",
+          "ce"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q08",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Hewan belang yang melompat dan mengaum diawali huruf h adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Harimau diawali dengan huruf h.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "38-41",
+        "activityReference": "Kosakata huruf h",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Harimau",
+          "Kucing",
+          "Kelinci",
+          "Kuda"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q09",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Alat minum kecil yang diawali suku kata 'ca-' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Cangkir diawali suku kata ca-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "42-47",
+        "activityReference": "Kosakata suku kata ca-",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Cangkir",
+          "Celana",
+          "Handuk",
+          "Cermin"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q10",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Tokoh yang belajar naik sepeda dalam cerita Bab 2 bernama...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Caca adalah tokoh utama cerita Caca Bisa.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "42-47",
+        "activityReference": "Cerita Caca Bisa",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Caca",
+          "Boni",
+          "Dilo",
+          "Mimi"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q11",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Mengapa kita tidak boleh bermain di jalan raya?",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Jalan raya berbahaya karena banyak mobil dan sepeda motor.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "33-42",
+        "activityReference": "Bermain aman",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Karena banyak kendaraan lewat",
+          "Karena jalan terlalu bersih",
+          "Karena tidak ada rumput",
+          "Karena jalan terlalu lebar"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q12",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Tanda seru (!) digunakan dalam kalimat...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Tanda seru menunjukkan larangan, perintah, atau peringatan.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "35-37",
+        "activityReference": "Kalimat larangan",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Perintah atau larangan",
+          "Pertanyaan nama",
+          "Kalimat berita santai",
+          "Nama buah-buahan"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q13",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Kata 'hujan' diawali dengan suku kata...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'hujan' diawali suku kata hu-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "38-41",
+        "activityReference": "Suku kata ha-hi-hu-he-ho",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "hu",
+          "ha",
+          "ho",
+          "he"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q14",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Suku kata 'ci-' terdapat pada kata...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'cincin' diawali suku kata ci-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "42-47",
+        "activityReference": "Suku kata ca-ci-cu-ce-co",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Cincin",
+          "Cangkir",
+          "Cokelat",
+          "Cermin"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q15",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Benda untuk mengeringkan badan diawali huruf h adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Handuk diawali huruf H.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "38-41",
+        "activityReference": "Kosakata huruf h",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Handuk",
+          "Cermin",
+          "Celana",
+          "Cangkir"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q16",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Sebelum bermain di luar rumah, kita sebaiknya...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Berpamitan penting agar orang tua tahu keberadaan kita.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "33-42",
+        "activityReference": "Bermain aman",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Berpamitan kepada orang tua",
+          "Langsung lari keluar",
+          "Mengunci pintu dari luar",
+          "Menangis keras-keras"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q17",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "SHORT_ANSWER",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Tuliskan suku kata pertama dari kata 'harimau'!",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'harimau' diawali suku kata ha-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "38-41",
+        "activityReference": "Suku kata ha-hi-hu-he-ho",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "accepted": [
+          "ha",
+          "Ha",
+          "HA"
+        ]
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q18",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "TRACE_LETTER",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Tebalkan huruf H kecil pada lembar latihanmu.",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Latihan menulis huruf H/h.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "38-41",
+        "activityReference": "Menulis huruf H",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "evaluationStatus": "MANUAL_GRADING_REQUIRED"
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q19",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "ORAL_RESPONSE",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Sebutkan dua tempat bermain yang aman di sekitar rumahmu!",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Menyebutkan contoh tempat bermain aman.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "42-42",
+        "activityReference": "Berbicara tempat aman",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "evaluationStatus": "MANUAL_GRADING_REQUIRED"
+      }
+    },
+    {
+      "questionId": "BI-G1-CH02-Q20",
+      "chapterId": "BI-G1-CH02",
+      "chapterNumber": 2,
+      "blueprintObjectiveId": "BO-3",
+      "objectiveId": "LO-BI2-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH02",
+        "text": "Pasangan kata dan suku kata awal yang BENAR adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Cangkir diawali ca-, Hidung diawali hi-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH02",
+        "printedPageRange": "38-47",
+        "activityReference": "Analisis suku kata",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Cangkir = ca-, Hidung = hi-",
+          "Cangkir = cu-, Hidung = ha-",
+          "Cangkir = co-, Hidung = hu-",
+          "Cangkir = ce-, Hidung = he-"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q01",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Sebelum makan, kita harus mencuci tangan menggunakan...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Cuci tangan dengan air bersih mengalir dan sabun membunuh kuman.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "66-72",
+        "activityReference": "Kebersihan diri",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Air mengalir dan sabun",
+          "Minyak goreng",
+          "Kecap manis",
+          "Air garam"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q02",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Makanan yang dihinggapi lalat adalah makanan yang...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Lalat membawa kuman sehingga makanan menjadi kotor.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "76-77",
+        "activityReference": "Makanan kotor dan lalat",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Kotor",
+          "Bersih",
+          "Sehat",
+          "Wangikan"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q03",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Saat bersin atau pilek, kita menutup hidung menggunakan...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Menutup dengan siku bagian dalam mencegah kuman menyebar.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "60-72",
+        "activityReference": "Menutup mulut saat bersin",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Siku bagian dalam atau tisu",
+          "Tangan lalu salaman",
+          "Tidak ditutup",
+          "Baju teman"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q04",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Kuman yang masuk ke dalam tubuh dapat membuat kita...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kuman adalah penyebab tubuh menjadi sakit.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "56-62",
+        "activityReference": "Cerita Awas Kuman",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Sakit",
+          "Sehat",
+          "Kuat",
+          "Tinggi"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q05",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Kata 'kuman' diawali dengan suku kata...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'kuman' diawali suku kata ku-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "63-65",
+        "activityReference": "Suku kata ka-ki-ku-ke-ko",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "ku",
+          "ka",
+          "ke",
+          "ko"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q06",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Suku kata pertama dari kata 'kaki' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'kaki' diawali suku kata ka-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "63-65",
+        "activityReference": "Suku kata ka-ki-ku-ke-ko",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "ka",
+          "ki",
+          "ku",
+          "ke"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q07",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Suku kata pertama dari kata 'kuda' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'kuda' diawali suku kata ku-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "63-65",
+        "activityReference": "Suku kata ka-ki-ku-ke-ko",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "ku",
+          "ka",
+          "ko",
+          "ki"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q08",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Tokoh yang sedang bersin dan pilek dalam cerita Bab 3 bernama...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Dilo adalah tokoh yang sedang pilek dalam cerita Awas Kuman.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "57-60",
+        "activityReference": "Cerita Awas Kuman",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Dilo",
+          "Boni",
+          "Caca",
+          "Gaga"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q09",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Hewan pemakan rumput berlari kencang diawali suku kata 'ku-' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kuda diawali suku kata ku-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "63-65",
+        "activityReference": "Kosakata suku kata ku-",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Kuda",
+          "Kucing",
+          "Kera",
+          "Kelinci"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q10",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Benda mendinginkan udara diawali suku kata 'ki-' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kipas diawali suku kata ki-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "63-65",
+        "activityReference": "Kosakata suku kata ki-",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Kipas",
+          "Kaki",
+          "Kopi",
+          "Kuda"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q11",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Mengapa makanan kotor tidak boleh dimakan?",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Makanan kotor mengandung kuman yang menyebabkan sakit perut.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "76-77",
+        "activityReference": "Pasar bersih dan kotor",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Mengandung kuman penyebab sakit perut",
+          "Harganya terlalu mahal",
+          "Rasanya terlalu manis",
+          "Warnanya terlalu cerah"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q12",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Langkah pertama cuci tangan yang benar adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Basahi tangan dengan air mengalir sebelum memakai sabun.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "66-72",
+        "activityReference": "Petunjuk cuci tangan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Membasahi tangan dengan air bersih mengalir",
+          "Mengelap tangan kotor",
+          "Mematikan keran",
+          "Memakai kain lap basah"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q13",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Kata 'kelinci' diawali dengan suku kata...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'kelinci' diawali suku kata ke-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "63-65",
+        "activityReference": "Suku kata ka-ki-ku-ke-ko",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "ke",
+          "ka",
+          "ki",
+          "ku"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q14",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Kata 'kopi' diawali dengan suku kata...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'kopi' diawali suku kata ko-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "63-65",
+        "activityReference": "Suku kata ka-ki-ku-ke-ko",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "ko",
+          "ku",
+          "ke",
+          "ka"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q15",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Kuman tidak dapat dilihat dengan mata telanjang karena ukurannya...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kuman berukuran sangat kecil sehingga tidak terlihat langsung.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "56-62",
+        "activityReference": "Pengamatan kuman",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Sangat kecil",
+          "Sangat besar",
+          "Sangat tinggi",
+          "Sangat berat"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q16",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Ciri pasar yang bersih adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Pasar bersih bebas dari sampah berserakan dan lalat.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "76-77",
+        "activityReference": "Pasar bersih dan kotor",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Tidak ada sampah berserakan dan tidak bau",
+          "Banyak lalat berterbangan",
+          "Sampah menumpuk",
+          "Genangan air hitam"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q17",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP02",
+      "questionType": "SHORT_ANSWER",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Tuliskan suku kata pertama dari kata 'kuman'!",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'kuman' diawali suku kata ku-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "63-65",
+        "activityReference": "Suku kata ka-ki-ku-ke-ko",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "accepted": [
+          "ku",
+          "Ku",
+          "KU"
+        ]
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q18",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP02",
+      "questionType": "TRACE_LETTER",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Tebalkan huruf K kapital pada lembar latihanmu.",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Latihan menulis huruf K/k.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "63-65",
+        "activityReference": "Menulis huruf K",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "evaluationStatus": "MANUAL_GRADING_REQUIRED"
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q19",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP01",
+      "questionType": "ORAL_RESPONSE",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Sebutkan dua waktu yang penting untuk mencuci tangan!",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Menyebutkan waktu penting cuci tangan.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "66-72",
+        "activityReference": "Kebiasaan sehat",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "evaluationStatus": "MANUAL_GRADING_REQUIRED"
+      }
+    },
+    {
+      "questionId": "BI-G1-CH03-Q20",
+      "chapterId": "BI-G1-CH03",
+      "chapterNumber": 3,
+      "blueprintObjectiveId": "BO-5",
+      "objectiveId": "LO-BI3-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH03",
+        "text": "Urutan suku kata untuk membentuk kata 'K-A-K-I' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'kaki' dibentuk dari suku kata ka dan ki.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH03",
+        "printedPageRange": "63-65",
+        "activityReference": "Penggabungan suku kata",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "ka - ki",
+          "ki - ka",
+          "ku - ke",
+          "ko - ka"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q01",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Gerakan menjauhkan benda dari tubuh kita disebut...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Mendorong adalah menggerakkan benda menjauhi tubuh.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "102-103",
+        "activityReference": "Gerak mendorong dan menarik",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Mendorong",
+          "Menarik",
+          "Melompat",
+          "Memutar"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q02",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Gerakan mendekatkan benda ke tubuh kita disebut...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Menarik adalah menggerakkan benda mendekati tubuh.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "102-103",
+        "activityReference": "Gerak mendorong dan menarik",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Menarik",
+          "Mendorong",
+          "Melempar",
+          "Memukul"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q03",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Hewan yang bergerak dengan cara melompat adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kelinci berpindah tempat dengan cara melompat.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "92-93",
+        "activityReference": "Gerak hewan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Kelinci",
+          "Ikan",
+          "Ular",
+          "Burung"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q04",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Hewan yang bergerak dengan cara berenang di air adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Ikan berenang di dalam air.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "92-93",
+        "activityReference": "Gerak hewan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Ikan",
+          "Burung",
+          "Kuda",
+          "Kelinci"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q05",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Kata 'lalat' diawali dengan suku kata...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'lalat' diawali suku kata la-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "92-95",
+        "activityReference": "Suku kata la-li-lu-le-lo",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "la",
+          "li",
+          "lu",
+          "le"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q06",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Suku kata pertama dari kata 'lilin' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'lilin' diawali suku kata li-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "92-95",
+        "activityReference": "Suku kata la-li-lu-le-lo",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "li",
+          "la",
+          "le",
+          "lo"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q07",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Suku kata pertama dari kata 'lutut' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'lutut' diawali suku kata lu-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "92-95",
+        "activityReference": "Suku kata la-li-lu-le-lo",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "lu",
+          "lo",
+          "la",
+          "li"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q08",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Permainan tradisional bersama teman dalam Bab 4 adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Permainan tradisional Bab 4 adalah Ular Naga.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "96-100",
+        "activityReference": "Permainan Ular Naga",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Ular Naga",
+          "Petak Sumpet",
+          "Bakiak",
+          "Egrang"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q09",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Burung bergerak berpindah di udara dengan cara...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Burung menggunakan sayap untuk terbang.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "92-93",
+        "activityReference": "Gerak hewan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Terbang",
+          "Berenang",
+          "Merayap",
+          "Melompat"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q10",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Bagian tubuh antara kepala dan dada diawali suku kata 'le-' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Leher diawali suku kata le-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "92-95",
+        "activityReference": "Kosakata suku kata le-",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Leher",
+          "Lutut",
+          "Lengan",
+          "Lidah"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q11",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Saat memajukan gerobak ke depan, kita melakukan gerakan...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Memajukan gerobak menjauhi tubuh adalah mendorong.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "102-103",
+        "activityReference": "Aktivitas mendorong",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Mendorong",
+          "Menarik",
+          "Memutar",
+          "Mengangkat"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q12",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Saat menimba air dengan tali kerek, tangan kita melakukan gerakan...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Menimba air tali ditarik mendekati tubuh.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "102-103",
+        "activityReference": "Aktivitas menarik",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Menarik",
+          "Mendorong",
+          "Mengocok",
+          "Menebas"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q13",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Kata 'leher' diawali dengan suku kata...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'leher' diawali suku kata le-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "92-95",
+        "activityReference": "Suku kata la-li-lu-le-lo",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "le",
+          "la",
+          "li",
+          "lo"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q14",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Kata 'lomba' diawali dengan suku kata...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'lomba' diawali suku kata lo-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "92-95",
+        "activityReference": "Suku kata la-li-lu-le-lo",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "lo",
+          "lu",
+          "le",
+          "la"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q15",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Katak berpindah tempat dengan cara...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Katak berpindah tempat dengan cara melompat.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "92-93",
+        "activityReference": "Gerak hewan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Melompat",
+          "Terbang",
+          "Merayap",
+          "Berenang"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q16",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Sikap yang baik saat bermain Ular Naga adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Saat bermain kita harus rukun dan jujur.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "96-100",
+        "activityReference": "Bermain Ular Naga",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Rukun dan tidak curang",
+          "Marah jika terkejar",
+          "Berebut tempat",
+          "Mendorong teman"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q17",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP02",
+      "questionType": "SHORT_ANSWER",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Tuliskan suku kata pertama dari kata 'lagu'!",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'lagu' diawali suku kata la-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "92-95",
+        "activityReference": "Suku kata la-li-lu-le-lo",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "accepted": [
+          "la",
+          "La",
+          "LA"
+        ]
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q18",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP02",
+      "questionType": "TRACE_LETTER",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Tebalkan huruf L kecil pada lembar latihanmu.",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Latihan menulis huruf L/l.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "92-95",
+        "activityReference": "Menulis huruf L",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "evaluationStatus": "MANUAL_GRADING_REQUIRED"
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q19",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP01",
+      "questionType": "ORAL_RESPONSE",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Sebutkan satu contoh kegiatan di rumah yang menggunakan gerakan mendorong!",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Menyebutkan contoh gerak mendorong.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "102-103",
+        "activityReference": "Aktivitas harian",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "evaluationStatus": "MANUAL_GRADING_REQUIRED"
+      }
+    },
+    {
+      "questionId": "BI-G1-CH04-Q20",
+      "chapterId": "BI-G1-CH04",
+      "chapterNumber": 4,
+      "blueprintObjectiveId": "BO-7",
+      "objectiveId": "LO-BI4-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH04",
+        "text": "Pasangan hewan dan cara geraknya yang BENAR adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kelinci melompat, Ikan berenang.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH04",
+        "printedPageRange": "92-93",
+        "activityReference": "Klasifikasi gerak hewan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Kelinci = Melompat, Ikan = Berenang",
+          "Kelinci = Terbang, Ikan = Melompat",
+          "Kelinci = Berenang, Ikan = Terbang",
+          "Kelinci = Merayap, Ikan = Terbang"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q01",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Saat kita membutuhkan bantuan teman, kata ajaib yang diucapkan adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'tolong' diucapkan saat meminta bantuan.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "122-133",
+        "activityReference": "Empat kata ajaib",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Tolong",
+          "Maaf",
+          "Permisi",
+          "Awas"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q02",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Setelah menerima bantuan dari orang lain, kita mengucapkan...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'terima kasih' diucapkan saat menerima bantuan/pemberian.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "122-133",
+        "activityReference": "Empat kata ajaib",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Terima kasih",
+          "Maaf",
+          "Tolong",
+          "Halo"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q03",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Jika kita tidak sengaja menyenggol teman, kita harus mengucapkan...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'maaf' diucapkan saat melakukan kesalahan.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "122-133",
+        "activityReference": "Empat kata ajaib",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Maaf",
+          "Terima kasih",
+          "Permisi",
+          "Tolong"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q04",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Saat mau lewat di depan orang yang lebih tua, kata yang diucapkan adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'permisi' diucapkan saat meminta izin lewat.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "122-133",
+        "activityReference": "Empat kata ajaib",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Permisi",
+          "Tolong",
+          "Maaf",
+          "Terima kasih"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q05",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Tanda baca yang diletakkan di akhir kalimat berita adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kalimat berita diakhiri dengan tanda titik (.).",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "122-123",
+        "activityReference": "Tanda titik",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Titik (.)",
+          "Tanya (?)",
+          "Seru (!)",
+          "Koma (,)"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q06",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP03",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Kata 'mata' diawali dengan suku kata...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'mata' diawali suku kata ma-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "118-121",
+        "activityReference": "Suku kata ma-mi-mu-me-mo",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "ma",
+          "mi",
+          "mu",
+          "me"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q07",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP03",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Suku kata pertama dari kata 'minum' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'minum' diawali suku kata mi-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "118-121",
+        "activityReference": "Suku kata ma-mi-mu-me-mo",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "mi",
+          "ma",
+          "me",
+          "mo"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q08",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP03",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Tokoh anak perempuan yang pemalu dalam cerita Bab 5 bernama...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Mimi adalah tokoh pemalu dalam cerita Mimi dan Maya.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "111-117",
+        "activityReference": "Cerita Mimi dan Maya",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Mimi",
+          "Boni",
+          "Dilo",
+          "Maya"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q09",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP03",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Benda tempat belajar di kelas diawali suku kata 'me-' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Meja diawali suku kata me-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "118-121",
+        "activityReference": "Kosakata suku kata me-",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Meja",
+          "Mobil",
+          "Muka",
+          "Mata"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q10",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP03",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Kendaraan roda empat yang diawali suku kata 'mo-' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Mobil diawali suku kata mo-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "118-121",
+        "activityReference": "Kosakata suku kata mo-",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Mobil",
+          "Meja",
+          "Mata",
+          "Muka"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q11",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Kalimat 'Mimi membaca buku di perpustakaan' diakhiri dengan tanda...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kalimat berita diakhiri dengan tanda titik (.).",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "122-123",
+        "activityReference": "Penggunaan tanda titik",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Titik (.)",
+          "Seru (!)",
+          "Tanya (?)",
+          "Koma (,)"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q12",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Maya hendak meminjam pensil warna dari Mimi. Kalimat santunnya adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Meminta pinjam barang orang lain harus santun dengan kata tolong.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "123-133",
+        "activityReference": "Penggunaan kata ajaib",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Mimi, tolong pinjamkan pensil warnamu",
+          "Mimi, berikan pensilmu sekarang!",
+          "Ambil pensil tanpa izin",
+          "Mimi, kamu pelit sekali!"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q13",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP03",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Kata 'muka' diawali dengan suku kata...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'muka' diawali suku kata mu-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "118-121",
+        "activityReference": "Suku kata ma-mi-mu-me-mo",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "mu",
+          "ma",
+          "mi",
+          "me"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q14",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Mengapa kita menggunakan kata-kata ajaib saat berbicara?",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata ajaib menjaga kesopanan dan kerukunan antar sesama.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "122-133",
+        "activityReference": "Manfaat bahasa sopan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Agar terjalin hubungan yang sopan dan rukun",
+          "Agar ditakuti teman",
+          "Agar dipuji guru",
+          "Agar mendapat hadiah"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q15",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Empat kata ajaib yang dipelajari dalam Bab 5 adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Empat kata ajaib kesopanan: Maaf, Tolong, Terima Kasih, Permisi.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "122-133",
+        "activityReference": "Empat kata ajaib",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Maaf, Tolong, Terima Kasih, Permisi",
+          "Buka, Tutup, Tarik, Dorong",
+          "Keras, Pelan, Tinggi, Rendah",
+          "Atas, Bawah, Kiri, Kanan"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q16",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Manakah penulisan kalimat berita yang BENAR menggunakan tanda titik?",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kalimat berita diakhiri dengan tanda titik di akhir.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "122-123",
+        "activityReference": "Penggunaan tanda titik",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Boni bermain bola di lapangan.",
+          "Boni bermain bola di lapangan!",
+          "Boni bermain bola di lapangan?",
+          "Boni bermain bola di lapangan,"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q17",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP03",
+      "questionType": "SHORT_ANSWER",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Tuliskan suku kata pertama dari kata 'maaf'!",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'maaf' diawali suku kata ma-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "118-121",
+        "activityReference": "Suku kata ma-mi-mu-me-mo",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "accepted": [
+          "ma",
+          "Ma",
+          "MA"
+        ]
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q18",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP03",
+      "questionType": "TRACE_LETTER",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Tebalkan huruf M besar pada lembar latihanmu.",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Latihan menulis huruf M/m.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "118-121",
+        "activityReference": "Menulis huruf M",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "evaluationStatus": "MANUAL_GRADING_REQUIRED"
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q19",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP01",
+      "questionType": "ORAL_RESPONSE",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Ucapkan kalimat meminta tolong yang sopan kepada ibumu!",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Praktik ucapan meminta tolong.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "122-133",
+        "activityReference": "Bahasa sosial sopan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "evaluationStatus": "MANUAL_GRADING_REQUIRED"
+      }
+    },
+    {
+      "questionId": "BI-G1-CH05-Q20",
+      "chapterId": "BI-G1-CH05",
+      "chapterNumber": 5,
+      "blueprintObjectiveId": "BO-9",
+      "objectiveId": "LO-BI5-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH05",
+        "text": "Pasangan situasi dan kata ajaib yang BENAR adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Menabrak = Maaf, Diberi kue = Terima kasih.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH05",
+        "printedPageRange": "122-133",
+        "activityReference": "Penerapan kata ajaib",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Menabrak teman = Maaf, Diberi kue = Terima kasih",
+          "Menabrak teman = Terima kasih, Diberi kue = Tolong",
+          "Menabrak teman = Permisi, Diberi kue = Maaf",
+          "Menabrak teman = Tolong, Diberi kue = Permisi"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q01",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Kiki adalah kelinci berbadan kecil, sedangkan Gaga adalah gajah berbadan...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Gaga si gajah berbadan besar.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "141-149",
+        "activityReference": "Cerita Kiki dan Gaga",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Besar",
+          "Tipis",
+          "Pendek",
+          "Kecil"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q02",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Walaupun Kiki dan Gaga memiliki bentuk tubuh berbeda, mereka tetap...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Meskipun berbeda bentuk tubuh mereka berteman rukun.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "141-149",
+        "activityReference": "Menghargai perbedaan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Berteman rukun",
+          "Membenci",
+          "Tidak mau bermain",
+          "Sering bertengkar"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q03",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Kata 'gajah' diawali dengan suku kata...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'gajah' diawali suku kata ga-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "150-153",
+        "activityReference": "Suku kata ga-gi-gu-ge-go",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "ga",
+          "gi",
+          "gu",
+          "ge"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q04",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Suku kata pertama dari kata 'gigi' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'gigi' diawali suku kata gi-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "150-153",
+        "activityReference": "Suku kata ga-gi-gu-ge-go",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "gi",
+          "ga",
+          "go",
+          "gu"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q05",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Suku kata pertama dari kata 'gula' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'gula' diawali suku kata gu-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "150-153",
+        "activityReference": "Suku kata ga-gi-gu-ge-go",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "gu",
+          "ge",
+          "ga",
+          "gi"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q06",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Bahan manis untuk teh diawali suku kata 'gu-' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Gula diawali suku kata gu-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "150-153",
+        "activityReference": "Kosakata suku kata gu-",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Gula",
+          "Garam",
+          "Gurita",
+          "Gajah"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q07",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Hewan besar pemakan pisang diawali suku kata 'go-' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Gorila diawali suku kata go-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "150-153",
+        "activityReference": "Kosakata suku kata go-",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Gorila",
+          "Gajah",
+          "Garuda",
+          "Gunting"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Di taman ada 2 anak berkacamata dan 3 anak tidak berkacamata. Berapa anak yang berkacamata?",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Jumlah anak berkacamata adalah 2.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "155-157",
+        "activityReference": "Menghitung ciri fisik",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "2",
+          "3",
+          "5",
+          "4"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q09",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Tokoh Gaga dalam cerita Bab 6 adalah hewan...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Gaga adalah gajah besar yang ramah.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "141-149",
+        "activityReference": "Cerita Kiki dan Gaga",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Gajah",
+          "Kelinci",
+          "Kucing",
+          "Kuda"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q10",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Tokoh Kiki dalam cerita Bab 6 adalah hewan...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kiki adalah kelinci kecil yang lincah.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "141-149",
+        "activityReference": "Cerita Kiki dan Gaga",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Kelinci",
+          "Gajah",
+          "Burung",
+          "Kucing"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q11",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Kata 'gelas' diawali dengan suku kata...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'gelas' diawali suku kata ge-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "150-153",
+        "activityReference": "Suku kata ga-gi-gu-ge-go",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "ge",
+          "ga",
+          "gi",
+          "go"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q12",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Mengapa kita harus menghargai perbedaan teman di kelas?",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Setiap anak ciptaan Tuhan memiliki keunikan dan keistimewaan.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "148-149",
+        "activityReference": "Menghargai keberagaman",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Karena setiap anak unik dan istimewa",
+          "Agar bisa bermusuhan",
+          "Agar semua terlihat sama",
+          "Agar suasana sepi"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q13",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Di kelas ada 4 anak berambut lurus dan 3 anak berambut keriting. Berapa jumlah seluruh anak?",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "4 ditambah 3 sama dengan 7 anak.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "155-157",
+        "activityReference": "Menghitung jumlah benda",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "7",
+          "4",
+          "3",
+          "5"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q14",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Kalimat 'Gaga gajah gembira' semua katanya diawali huruf...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Gaga, gajah, dan gembira semuanya diawali huruf G.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "154-154",
+        "activityReference": "Membaca kalimat huruf G",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "G",
+          "K",
+          "B",
+          "M"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q15",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Ciri fisik Gaga yang berbeda dari Kiki adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Gaga gajah berbadan besar bertelinga lebar.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "141-149",
+        "activityReference": "Mengamati ciri fisik",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Badannya besar dan bertelinga lebar",
+          "Berbulu putih halus",
+          "Lincah melompat",
+          "Memiliki belalai kecil"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q16",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Melihat teman memakai kacamata, sikap kita adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kita tidak boleh mengejek perbedaan teman.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "148-149",
+        "activityReference": "Sikap terpuji",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Menghormati dan tidak mengejek",
+          "Mentertawakan",
+          "Mengejek",
+          "Menjauhi"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q17",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "SHORT_ANSWER",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Tuliskan suku kata pertama dari kata 'gajah'!",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'gajah' diawali suku kata ga-.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "150-153",
+        "activityReference": "Suku kata ga-gi-gu-ge-go",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "accepted": [
+          "ga",
+          "Ga",
+          "GA"
+        ]
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q18",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "TRACE_LETTER",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Tebalkan huruf G besar pada lembar latihanmu.",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Latihan menulis huruf G/g.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "150-153",
+        "activityReference": "Menulis huruf G",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "evaluationStatus": "MANUAL_GRADING_REQUIRED"
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q19",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "ORAL_RESPONSE",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Ceritakan secara singkat satu perbedaan fisik antara kamu dan temanmu!",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Menjelaskan perbedaan fisik dengan santun.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "148-149",
+        "activityReference": "Berbicara tentang perbedaan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "evaluationStatus": "MANUAL_GRADING_REQUIRED"
+      }
+    },
+    {
+      "questionId": "BI-G1-CH06-Q20",
+      "chapterId": "BI-G1-CH06",
+      "chapterNumber": 6,
+      "blueprintObjectiveId": "BO-11",
+      "objectiveId": "LO-BI6-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH06",
+        "text": "Manakah deret kata yang semuanya diawali keluarga huruf G?",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Semua kata diawali keluarga huruf G (ga, gi, gu, ge, go).",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH06",
+        "printedPageRange": "150-153",
+        "activityReference": "Analisis kata huruf G",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Gajah, Gigi, Gula, Gelas, Gorila",
+          "Kucing, Kuda, Kuman, Kaki, Kipas",
+          "Boni, Bola, Batu, Baju, Bebek",
+          "Mimi, Mata, Meja, Mobil, Muka"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q01",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Hal yang harus dipenuhi untuk bertahan hidup sehat disebut...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kebutuhan adalah barang penting untuk hidup sehat.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "179-181",
+        "activityReference": "Kebutuhan dan keinginan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Kebutuhan",
+          "Keinginan",
+          "Mainan",
+          "Hadiah"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q02",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Contoh kebutuhan pokok anak sekolah adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Makanan sehat dan seragam sekolah adalah kebutuhan utama.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "179-181",
+        "activityReference": "Contoh kebutuhan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Makanan sehat dan seragam",
+          "Mobil balap mainan",
+          "Robot mahal",
+          "Boneka besar"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q03",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Alat pembayaran sah saat membeli barang adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Uang adalah alat pembayar sah saat berbelanja.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "182-189",
+        "activityReference": "Mengenal uang",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Uang",
+          "Batu",
+          "Daun",
+          "Kertas biasa"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q04",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Uang keras berbentuk bulat lingkaran disebut...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Uang dari bahan logam berbentuk koin bundar.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "182-189",
+        "activityReference": "Uang logam",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Uang logam",
+          "Uang kertas",
+          "Cek",
+          "Kartu mainan"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q05",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Uang berbentuk lembaran tipis disebut...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Uang berbentuk lembaran terbuat dari bahan kertas.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "182-189",
+        "activityReference": "Uang kertas",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Uang kertas",
+          "Uang logam",
+          "Uang koin",
+          "Karcis"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q06",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Tempat menyimpan sisa uang saku agar aman adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Celengan adalah tempat aman menabung uang saku.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "182-194",
+        "activityReference": "Menabung uang",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Celengan atau tabungan",
+          "Di jalanan",
+          "Di bawah keset",
+          "Di dalam selokan"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q07",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Tempat bertemunya penjual dan pembeli barang adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Pasar adalah tempat jual beli barang kebutuhan.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "166-174",
+        "activityReference": "Kosakata pasar",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Pasar",
+          "Lapangan bola",
+          "Kolam renang",
+          "Stasiun"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q08",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Tokoh anak laki-laki yang pergi ke pasar dalam Bab 7 bernama...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Bimo pergi bersama Ayah ke pasar.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "167-174",
+        "activityReference": "Cerita Bimo di pasar",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Bimo",
+          "Boni",
+          "Dilo",
+          "Bayu"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q09",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Mainan robot baru termasuk dalam kategori...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Mainan baru adalah contoh keinginan yang bisa ditunda.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "179-181",
+        "activityReference": "Contoh keinginan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Keinginan",
+          "Kebutuhan",
+          "Kewajiban",
+          "Kutipan"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q10",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Air minum bersih untuk mengobati haus adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Air minum adalah kebutuhan pokok agar tidak dehidrasi.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "179-181",
+        "activityReference": "Kebutuhan pokok",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Kebutuhan",
+          "Keinginan",
+          "Hadiah",
+          "Hobi"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q11",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Mengapa kita mendahulukan kebutuhan daripada keinginan?",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kebutuhan harus didahulukan agar hidup sehat dan teratur.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "179-181",
+        "activityReference": "Sikap bijak keuangan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Agar uang hemat dan hal penting terpenuhi",
+          "Agar bisa pamer",
+          "Agar celengan kosong",
+          "Agar dipuji pedagang"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q12",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Ciri-ciri uang logam adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Uang logam keras, berbentuk bulat koin, berdenting.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "182-189",
+        "activityReference": "Ciri uang logam",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Berbentuk bulat keras dan gemerincing",
+          "Berbentuk lembaran tipis robek",
+          "Terbuat dari kain",
+          "Berbentuk persegi panjang kain"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q13",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Bimo punya uang. Ia ingin buku tulis dan mainan. Jika hanya cukup satu, yang dibeli adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Buku tulis adalah kebutuhan belajar yang harus didahulukan.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "179-181",
+        "activityReference": "Pilihan bijak",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Buku tulis untuk belajar",
+          "Mainan robot",
+          "Dibuang",
+          "Beli permen saja"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q14",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Kata 'uang' terdiri dari dua suku kata yaitu...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'uang' dieja u dan ang.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "175-179",
+        "activityReference": "Mengeja kata uang",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "u - ang",
+          "ua - ng",
+          "un - ag",
+          "u - a - n - g"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q15",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Menyisihkan sebagian uang saku setiap hari disebut...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Menabung adalah menyimpan sebagian uang saku.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "182-194",
+        "activityReference": "Mengenal menabung",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Menabung",
+          "Membuang",
+          "Meminta",
+          "Menghamburkan"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q16",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Sayuran segar dan buah di pasar tergolong barang...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Sayur dan buah adalah makanan pokok kebutuhan hidup.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "179-181",
+        "activityReference": "Kebutuhan makanan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Kebutuhan makanan",
+          "Mainan koleksi",
+          "Hiasan dinding",
+          "Alat peraga"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q17",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP02",
+      "questionType": "SHORT_ANSWER",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Tuliskan kata tempat menabung uang koin di rumah!",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Celengan adalah wadah menabung koin di rumah.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "182-194",
+        "activityReference": "Menulis kata celengan",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "accepted": [
+          "celengan",
+          "Celengan",
+          "CELENGAN"
+        ]
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q18",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP02",
+      "questionType": "TRACE_LETTER",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Tebalkan huruf U besar pada lembar latihanmu.",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Latihan menulis huruf U/u.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "175-179",
+        "activityReference": "Menulis huruf U",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "evaluationStatus": "MANUAL_GRADING_REQUIRED"
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q19",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP01",
+      "questionType": "ORAL_RESPONSE",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Sebutkan satu barang kebutuhanmu dan satu barang keinginanmu!",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Menyebutkan kebutuhan dan keinginan.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "179-181",
+        "activityReference": "Berbicara kebutuhan/keinginan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "evaluationStatus": "MANUAL_GRADING_REQUIRED"
+      }
+    },
+    {
+      "questionId": "BI-G1-CH07-Q20",
+      "chapterId": "BI-G1-CH07",
+      "chapterNumber": 7,
+      "blueprintObjectiveId": "BO-13",
+      "objectiveId": "LO-BI7-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH07",
+        "text": "Kelompok barang yang SELURUHNYA merupakan KEBUTUHAN adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Nasi, air minum, dan pakaian sekolah semuanya kebutuhan.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH07",
+        "printedPageRange": "179-181",
+        "activityReference": "Klasifikasi kebutuhan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Nasi, Air minum, Pakaian sekolah",
+          "Mainan robot, Permen, Ice cream",
+          "Mobil balap, Es lilin, Komik",
+          "Video game, Permen karet, Cokelat"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q01",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Posisi burung yang terbang di udara berada di...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Terbang di udara menunjukkan posisi atas.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "199-201",
+        "activityReference": "Kata posisi atas",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Atas",
+          "Bawah",
+          "Dalam",
+          "Luar"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q02",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Posisi sepatu di bawah lantai meja terletak di...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Sepatu di lantai dekat kaki meja berada di posisi bawah.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "199-201",
+        "activityReference": "Kata posisi bawah",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Bawah",
+          "Atas",
+          "Luar",
+          "Dalam"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q03",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Tangan yang biasanya digunakan untuk makan sopan adalah tangan...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Makan dengan tangan kanan adalah cerminan sopan santun.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "196-198",
+        "activityReference": "Arah kanan dan kiri",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Kanan",
+          "Kiri",
+          "Belakang",
+          "Depan"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q04",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Gambar denah jalan dan petunjuk lokasi tempat disebut...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Peta adalah gambaran petunjuk lokasi tempat.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "196-198",
+        "activityReference": "Mengenal peta denah",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Peta",
+          "Foto",
+          "Lukisan",
+          "Cermin"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q05",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Petugas berseragam yang menjaga lalu lintas di jalan adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Polisi lalu lintas menjaga keamanan jalan raya.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "202-217",
+        "activityReference": "Petugas berseragam",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Polisi",
+          "Petani",
+          "Nelayan",
+          "Koki"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q06",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Petugas yang membantu memadamkan kebakaran adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Petugas pemadam memadamkan kobaran api.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "202-217",
+        "activityReference": "Petugas pemadam",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Pemadam kebakaran",
+          "Dokter",
+          "Guru",
+          "Pilot"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q07",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Petugas yang mengobati orang sakit di rumah sakit adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Dokter memeriksa dan mengobati pasien sakit.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "202-217",
+        "activityReference": "Petugas dokter",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Dokter",
+          "Satpam",
+          "Polisi",
+          "Petani"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q08",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Jika tersesat di tempat umum, sebaiknya meminta bantuan kepada...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Petugas berseragam dan satpam aman dimintai bantuan.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "213-217",
+        "activityReference": "Keselamatan diri",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Petugas berseragam atau satpam",
+          "Orang asing tidak dikenal",
+          "Anak kecil lain",
+          "Pedagang keliling"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q09",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Tokoh anak dalam Bab 8 yang menunjukkan rumahnya bernama...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Bayu adalah tokoh dalam denah rumah Bab 8.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "196-198",
+        "activityReference": "Cerita Rumah Bayu",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Bayu",
+          "Boni",
+          "Dilo",
+          "Bimo"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q10",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "EASY",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Pensil yang dimasukkan ke dalam kotak pensil berada di posisi...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Di dalam wadah berarti posisi dalam.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "199-201",
+        "activityReference": "Kata posisi dalam",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Dalam",
+          "Luar",
+          "Atas",
+          "Bawah"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q11",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Lawan kata dari 'kanan' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kanan berlawanan dengan kiri.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "196-198",
+        "activityReference": "Arah kanan dan kiri",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Kiri",
+          "Atas",
+          "Depan",
+          "Bawah"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q12",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Lawan kata dari 'atas' adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Atas berlawanan dengan bawah.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "199-201",
+        "activityReference": "Kata posisi atas bawah",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Bawah",
+          "Dalam",
+          "Kanan",
+          "Depan"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q13",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Mengapa kita TIDAK BOLEH ikut dengan orang asing yang tidak dikenal?",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Ikut orang asing berbahaya bagi keselamatan diri.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "213-217",
+        "activityReference": "Menjaga keselamatan diri",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Demi keselamatan diri dari bahaya",
+          "Karena orang asing galak",
+          "Karena sekolah tutup",
+          "Karena tidak ada sepeda"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q14",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Petugas berseragam yang menjaga pos gerbang sekolah adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Satpam bertugas menjaga keamanan pintu pos gerbang.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "202-217",
+        "activityReference": "Petugas satpam",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Satpam",
+          "Dokter",
+          "Koki",
+          "Petani"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q15",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP01",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Kucing tidur di bawah meja. Kata petunjuk letaknya adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Kata 'bawah' menunjukkan posisi di dasar meja.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "199-201",
+        "activityReference": "Penggunaan kata posisi",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Bawah",
+          "Luar",
+          "Kanan",
+          "Atas"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q16",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Jika belum dijemput saat pulang sekolah, tempat menunggu aman di...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Menunggu di dalam sekolah bersama guru/satpam paling aman.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "213-217",
+        "activityReference": "Keselamatan di sekolah",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "options": [
+          "Area sekolah bersama guru / satpam",
+          "Pinggir jalan raya sendirian",
+          "Toko di luar",
+          "Hutan dekat sekolah"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q17",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP01",
+      "questionType": "SHORT_ANSWER",
+      "difficulty": "MEDIUM",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Tuliskan lawan kata dari 'luar'!",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Lawan kata dari luar adalah dalam.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "199-201",
+        "activityReference": "Kata posisi dalam luar",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "accepted": [
+          "dalam",
+          "Dalam",
+          "DALAM"
+        ]
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q18",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP02",
+      "questionType": "TRACE_LETTER",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Tebalkan huruf P besar pada lembar latihanmu.",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Latihan menulis huruf P/p.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "196-198",
+        "activityReference": "Menulis huruf P",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "evaluationStatus": "MANUAL_GRADING_REQUIRED"
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q19",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP02",
+      "questionType": "ORAL_RESPONSE",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Ucapkan apa yang akan kamu lakukan jika tersesat di tempat umum!",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Menjelaskan tindakan keselamatan diri.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "213-217",
+        "activityReference": "Berbicara keselamatan",
+        "evidenceType": "DERIVED_ASSESSMENT"
+      },
+      "answerRule": {
+        "evaluationStatus": "MANUAL_GRADING_REQUIRED"
+      }
+    },
+    {
+      "questionId": "BI-G1-CH08-Q20",
+      "chapterId": "BI-G1-CH08",
+      "chapterNumber": 8,
+      "blueprintObjectiveId": "BO-15",
+      "objectiveId": "LO-BI8-TP02",
+      "questionType": "MULTIPLE_CHOICE",
+      "difficulty": "HARD",
+      "representation": "TEXT",
+      "validationStatus": "VALIDATED",
+      "content": {
+        "title": "Latihan BI-G1-CH08",
+        "text": "Pasangan petugas berseragam dan tugasnya yang BENAR adalah...",
+        "mediaUrl": null
+      },
+      "explanation": {
+        "title": "Penjelasan",
+        "text": "Polisi menjaga jalan, Dokter mengobati pasien.",
+        "mediaUrl": null
+      },
+      "sourceEvidence": {
+        "sourceId": "BI-G1-AKUBISA-REV",
+        "chapterId": "BI-G1-CH08",
+        "printedPageRange": "202-217",
+        "activityReference": "Tugas pekerja berseragam",
+        "evidenceType": "OFFICIAL_EXPLICIT"
+      },
+      "answerRule": {
+        "options": [
+          "Polisi = Menjaga jalan, Dokter = Mengobati pasien",
+          "Polisi = Mengobati pasien, Dokter = Memadamkan api",
+          "Pemadam = Menjaga pos satpam, Polisi = Mengajar kelas",
+          "Satpam = Mengobati pasien, Koki = Menjaga jalan"
+        ],
+        "correctIndex": 0
+      }
+    }
+  ]
+}
