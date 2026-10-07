@@ -1,5 +1,6 @@
 package com.prototype001.app.ui.quiz
 
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -7,6 +8,9 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.outlined.MenuBook
+import androidx.compose.material.icons.filled.Cancel
+import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.Info
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -23,6 +27,13 @@ import com.prototype001.app.domain.model.SourceEvidence
 import com.prototype001.app.domain.model.SourceEvidenceDetails
 import com.prototype001.app.ui.core.GradeOneTypography
 import com.prototype001.app.ui.core.rememberSoundEffectManager
+
+enum class OptionFeedbackState {
+    DEFAULT,
+    SELECTED,
+    CORRECT,
+    INCORRECT
+}
 
 @Composable
 fun QuizActiveScreen(
@@ -44,10 +55,16 @@ fun QuizActiveScreen(
 
     val scrollState = rememberScrollState()
 
+    // Local UI state to track if answer has been checked/submitted for current question
+    var isSubmitted by remember(state.currentIndex) { mutableStateOf(false) }
+
     // Reset scroll position to top when transitioning to a new question
     LaunchedEffect(state.currentIndex) {
         scrollState.scrollTo(0)
     }
+
+    val question = state.question
+    val currentSelectedOptionId = (state.currentInput as? AnswerData.SelectedOption)?.optionId
 
     Scaffold(
         modifier = Modifier
@@ -67,17 +84,41 @@ fun QuizActiveScreen(
                         .fillMaxWidth()
                         .padding(horizontal = 20.dp, vertical = 12.dp)
                 ) {
-                    Button(
-                        onClick = {
-                            soundManager.playClickSound()
-                            onNextClicked()
-                        },
-                        enabled = state.canContinue,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .height(64.dp)
-                    ) {
-                        Text("Lanjut →", style = GradeOneTypography.labelLarge)
+                    val isMcqOrSa = question is Question.MultipleChoice || question is Question.ShortAnswer
+
+                    if (!isSubmitted && isMcqOrSa) {
+                        Button(
+                            onClick = {
+                                soundManager.playClickSound()
+                                isSubmitted = true
+                                if (question is Question.MultipleChoice) {
+                                    if (currentSelectedOptionId == question.correctOptionId) {
+                                        soundManager.playSuccessSound()
+                                    } else {
+                                        soundManager.playErrorSound()
+                                    }
+                                }
+                            },
+                            enabled = state.canContinue,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(64.dp)
+                        ) {
+                            Text("Periksa Jawaban", style = GradeOneTypography.labelLarge)
+                        }
+                    } else {
+                        Button(
+                            onClick = {
+                                soundManager.playClickSound()
+                                onNextClicked()
+                            },
+                            enabled = state.canContinue,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .height(64.dp)
+                        ) {
+                            Text("Lanjut →", style = GradeOneTypography.labelLarge)
+                        }
                     }
                 }
             }
@@ -106,7 +147,7 @@ fun QuizActiveScreen(
                 IconButton(
                     onClick = {
                         soundManager.playClickSound()
-                        onSourceIconClicked(state.question.sourceEvidence)
+                        onSourceIconClicked(question.sourceEvidence)
                     },
                     modifier = Modifier.size(48.dp)
                 ) {
@@ -122,7 +163,7 @@ fun QuizActiveScreen(
 
             // Question Prompt Text
             Text(
-                text = state.question.content.localizedText ?: "",
+                text = question.content.localizedText ?: "",
                 style = GradeOneTypography.headlineLarge,
                 textAlign = TextAlign.Center,
                 modifier = Modifier.fillMaxWidth()
@@ -131,15 +172,26 @@ fun QuizActiveScreen(
             Spacer(modifier = Modifier.height(24.dp))
 
             // Question Content (MCQ options, Short Answer, or Trace/Oral instructions)
-            when (val q = state.question) {
+            when (val q = question) {
                 is Question.MultipleChoice -> {
                     q.options.forEachIndexed { index, option ->
                         val label = QuizPresentationRandomizer.getOptionLabel(index)
-                        val isSelected = (state.currentInput as? AnswerData.SelectedOption)?.optionId == option.optionId
+
+                        val feedbackState = when {
+                            !isSubmitted -> {
+                                if (currentSelectedOptionId == option.optionId) OptionFeedbackState.SELECTED
+                                else OptionFeedbackState.DEFAULT
+                            }
+                            option.optionId == q.correctOptionId -> OptionFeedbackState.CORRECT
+                            option.optionId == currentSelectedOptionId -> OptionFeedbackState.INCORRECT
+                            else -> OptionFeedbackState.DEFAULT
+                        }
+
                         AnswerCard(
                             label = label,
                             text = option.content.localizedText ?: "",
-                            isSelected = isSelected,
+                            feedbackState = feedbackState,
+                            enabled = !isSubmitted,
                             onClick = {
                                 soundManager.playClickSound()
                                 onAnswerSelected(AnswerData.SelectedOption(option.optionId))
@@ -154,6 +206,7 @@ fun QuizActiveScreen(
                     }
                     OutlinedTextField(
                         value = textValue,
+                        enabled = !isSubmitted,
                         onValueChange = {
                             textValue = it
                             onAnswerSelected(AnswerData.TextResponse(it))
@@ -183,6 +236,56 @@ fun QuizActiveScreen(
                 }
             }
 
+            // Explanation & Feedback Banner when submitted
+            if (isSubmitted && (question is Question.MultipleChoice || question is Question.ShortAnswer)) {
+                val isCorrect = if (question is Question.MultipleChoice) {
+                    currentSelectedOptionId == question.correctOptionId
+                } else {
+                    val userText = (state.currentInput as? AnswerData.TextResponse)?.text?.trim() ?: ""
+                    (question as Question.ShortAnswer).acceptedAnswers.any { it.equals(userText, ignoreCase = true) }
+                }
+
+                val expText = question.explanation.localizedText
+
+                Surface(
+                    color = if (isCorrect) Color(0xFFE8F5E9) else Color(0xFFFFF3E0),
+                    shape = MaterialTheme.shapes.medium,
+                    border = BorderStroke(1.5.dp, if (isCorrect) Color(0xFF2E7D32) else Color(0xFFEF6C00)),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(top = 16.dp)
+                ) {
+                    Row(
+                        modifier = Modifier.padding(16.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Icon(
+                            imageVector = if (isCorrect) Icons.Default.CheckCircle else Icons.Default.Info,
+                            contentDescription = null,
+                            tint = if (isCorrect) Color(0xFF2E7D32) else Color(0xFFEF6C00),
+                            modifier = Modifier.size(32.dp)
+                        )
+                        Spacer(modifier = Modifier.width(12.dp))
+                        Column {
+                            Text(
+                                text = if (isCorrect) "Hebat! Jawabanmu Benar 🎉" else "Yuk, Pelajari Lagi!",
+                                style = GradeOneTypography.headlineLarge.copy(fontSize = 18.sp),
+                                color = if (isCorrect) Color(0xFF2E7D32) else Color(0xFFE65100),
+                                fontWeight = FontWeight.Bold
+                            )
+                            if (!expText.isNullOrEmpty()) {
+                                Spacer(modifier = Modifier.height(4.dp))
+                                Text(
+                                    text = expText,
+                                    style = GradeOneTypography.bodyMedium,
+                                    color = MaterialTheme.colorScheme.onSurface
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+
             // Bottom Spacing within scroll container to prevent content clipping
             Spacer(modifier = Modifier.height(24.dp))
         }
@@ -193,22 +296,54 @@ fun QuizActiveScreen(
 fun AnswerCard(
     label: String,
     text: String,
-    isSelected: Boolean,
+    feedbackState: OptionFeedbackState,
+    enabled: Boolean,
     onClick: () -> Unit
 ) {
+    val borderColor = when (feedbackState) {
+        OptionFeedbackState.CORRECT -> Color(0xFF2E7D32)
+        OptionFeedbackState.INCORRECT -> Color(0xFFC62828)
+        OptionFeedbackState.SELECTED -> MaterialTheme.colorScheme.primary
+        OptionFeedbackState.DEFAULT -> Color(0xFFE0E0E0)
+    }
+
+    val borderWidth = when (feedbackState) {
+        OptionFeedbackState.DEFAULT -> 1.5.dp
+        else -> 3.dp
+    }
+
+    val containerColor = when (feedbackState) {
+        OptionFeedbackState.CORRECT -> Color(0xFFE8F5E9)
+        OptionFeedbackState.INCORRECT -> Color(0xFFFFEBEE)
+        OptionFeedbackState.SELECTED -> MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.4f)
+        OptionFeedbackState.DEFAULT -> MaterialTheme.colorScheme.surface
+    }
+
+    val badgeColor = when (feedbackState) {
+        OptionFeedbackState.CORRECT -> Color(0xFF2E7D32)
+        OptionFeedbackState.INCORRECT -> Color(0xFFC62828)
+        OptionFeedbackState.SELECTED -> MaterialTheme.colorScheme.primary
+        OptionFeedbackState.DEFAULT -> MaterialTheme.colorScheme.surfaceVariant
+    }
+
+    val badgeTextColor = when (feedbackState) {
+        OptionFeedbackState.DEFAULT -> MaterialTheme.colorScheme.onSurfaceVariant
+        else -> Color.White
+    }
+
     Surface(
         modifier = Modifier
             .fillMaxWidth()
             .heightIn(min = 64.dp)
-            .clickable(onClick = onClick)
+            .clickable(enabled = enabled, onClick = onClick)
             .border(
-                width = if (isSelected) 3.dp else 1.5.dp,
-                color = if (isSelected) MaterialTheme.colorScheme.primary else Color(0xFFE0E0E0),
+                width = borderWidth,
+                color = borderColor,
                 shape = MaterialTheme.shapes.medium
             ),
         shape = MaterialTheme.shapes.medium,
-        color = if (isSelected) MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.4f) else MaterialTheme.colorScheme.surface,
-        tonalElevation = if (isSelected) 4.dp else 1.dp
+        color = containerColor,
+        tonalElevation = if (feedbackState != OptionFeedbackState.DEFAULT) 4.dp else 1.dp
     ) {
         Row(
             modifier = Modifier
@@ -219,14 +354,14 @@ fun AnswerCard(
             // A/B/C/D Option Label Badge
             Surface(
                 shape = MaterialTheme.shapes.small,
-                color = if (isSelected) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.surfaceVariant,
+                color = badgeColor,
                 modifier = Modifier.size(40.dp)
             ) {
                 Box(contentAlignment = Alignment.Center) {
                     Text(
                         text = label,
                         style = GradeOneTypography.headlineLarge.copy(fontSize = 20.sp),
-                        color = if (isSelected) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurfaceVariant,
+                        color = badgeTextColor,
                         fontWeight = FontWeight.Bold
                     )
                 }
@@ -241,6 +376,27 @@ fun AnswerCard(
                 color = MaterialTheme.colorScheme.onSurface,
                 modifier = Modifier.weight(1f)
             )
+
+            // Trailing Feedback Icon for Correct/Incorrect
+            when (feedbackState) {
+                OptionFeedbackState.CORRECT -> {
+                    Icon(
+                        imageVector = Icons.Default.CheckCircle,
+                        contentDescription = "Benar",
+                        tint = Color(0xFF2E7D32),
+                        modifier = Modifier.size(28.dp)
+                    )
+                }
+                OptionFeedbackState.INCORRECT -> {
+                    Icon(
+                        imageVector = Icons.Default.Cancel,
+                        contentDescription = "Salah",
+                        tint = Color(0xFFC62828),
+                        modifier = Modifier.size(28.dp)
+                    )
+                }
+                else -> {}
+            }
         }
     }
 }

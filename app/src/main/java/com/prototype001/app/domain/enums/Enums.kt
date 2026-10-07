@@ -8,3 +8,7 @@ enum class Representation { TEXT, IMAGE, AUDIO, IMAGE_TEXT, AUDIO_TEXT }
 enum class Difficulty { EASY, MEDIUM, HARD }
 enum class StepType { OFFICIAL_CURRICULUM, DERIVED_SCAFFOLDING }
 enum class EvaluationStatus { PENDING, EVALUATED, MANUAL_GRADING_REQUIRED }
+
+enum class UserRole { CHILD, PARENT, TEACHER, ADMIN }
+enum class SyncStatus { SYNCED, PENDING_UPLOAD, PENDING_UPDATE, PENDING_DELETE }
+enum class QuizMode { BOOK, KISI_KISI, BATTLE, REMEDIAL, DAILY_CHALLENGE }

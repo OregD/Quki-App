@@ -28,6 +28,18 @@ class SoundEffectManager(private val view: View) {
             toneGenerator?.startTone(ToneGenerator.TONE_PROP_BEEP, 20)
         } catch (_: Exception) {}
     }
+
+    fun playSuccessSound() {
+        try {
+            toneGenerator?.startTone(ToneGenerator.TONE_PROP_ACK, 40)
+        } catch (_: Exception) {}
+    }
+
+    fun playErrorSound() {
+        try {
+            toneGenerator?.startTone(ToneGenerator.TONE_PROP_NACK, 50)
+        } catch (_: Exception) {}
+    }
 }
 
 @Composable

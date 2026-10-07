@@ -8,10 +8,12 @@ import com.prototype001.app.data.local.entity.ChapterEntity
 import com.prototype001.app.data.repository.OfflinePrototypeRepository
 import com.prototype001.app.domain.engine.QuizPresentationRandomizer
 import com.prototype001.app.domain.engine.ScoringEngine
+import com.prototype001.app.domain.enums.QuizMode
 import com.prototype001.app.domain.model.AnswerData
 import com.prototype001.app.domain.model.Question
 import com.prototype001.app.domain.model.SourceEvidence
 import com.prototype001.app.domain.model.SourceEvidenceDetails
+import com.prototype001.app.domain.usecase.GamificationUseCase
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -46,6 +48,7 @@ sealed interface QuizUiState {
 class QuizViewModel @Inject constructor(
     private val repository: OfflinePrototypeRepository,
     private val scoringEngine: ScoringEngine,
+    private val gamificationUseCase: GamificationUseCase,
     savedStateHandle: SavedStateHandle
 ) : ViewModel() {
 
@@ -187,6 +190,19 @@ class QuizViewModel @Inject constructor(
             val autoQuestions = questions.size - manualQuestions
 
             val correctAnswers = (result.overallScorePercentage * autoQuestions) / 100
+
+            // Invoke GamificationUseCase for Quki Phase 1 Gamification, Session & Attempt Persistence
+            gamificationUseCase.processQuizCompletion(
+                userId = "user_default_child",
+                blueprintId = blueprintId,
+                mode = QuizMode.BOOK,
+                bookId = questions.firstOrNull()?.sourceEvidence?.sourceId,
+                chapterId = questions.firstOrNull()?.sourceEvidence?.chapterId,
+                totalQuestions = questions.size,
+                correctCount = correctAnswers,
+                answers = answers,
+                questions = questions
+            )
 
             _uiState.value = QuizUiState.Finished(
                 attemptId = currentAttemptId,

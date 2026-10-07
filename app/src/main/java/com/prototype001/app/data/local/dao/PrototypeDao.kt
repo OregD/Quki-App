@@ -10,6 +10,7 @@ import com.prototype001.app.data.local.entity.BookFamilyEntity
 import com.prototype001.app.data.local.entity.BookSectionEntity
 import com.prototype001.app.data.local.entity.BookSourceEntity
 import com.prototype001.app.data.local.entity.ChapterEntity
+import com.prototype001.app.data.local.entity.DerivedAssessmentEntity
 import com.prototype001.app.data.local.entity.LearningObjectiveEntity
 import com.prototype001.app.data.local.entity.QuestionEntity
 import com.prototype001.app.data.local.entity.SkillEntity
@@ -59,6 +60,9 @@ interface PrototypeDao {
 
     @Insert(onConflict = OnConflictStrategy.IGNORE)
     suspend fun insertBlueprintObjective(objective: BlueprintObjectiveEntity): Long
+
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    suspend fun insertDerivedAssessments(assessments: List<DerivedAssessmentEntity>): List<Long>
 
     @Query("SELECT * FROM book_source WHERE sourceId = :sourceId")
     suspend fun getBookSource(sourceId: String): BookSourceEntity?

@@ -59,10 +59,24 @@ interface BookKnowledgeDao {
     @Query("SELECT * FROM learning_objective WHERE chapterId = :chapterId")
     suspend fun getObjectivesForChapter(chapterId: String): List<LearningObjectiveEntity>
 
-    @Query("SELECT derivedOpportunityId FROM derived_assessments WHERE chapterId = :chapterId LIMIT 1")
+    @Query("""
+        SELECT derivedOpportunityId FROM derived_assessments WHERE chapterId = :chapterId
+        UNION
+        SELECT bo.blueprintId FROM blueprint_objective bo 
+        INNER JOIN learning_objective lo ON bo.objectiveId = lo.objectiveId 
+        WHERE lo.chapterId = :chapterId
+        LIMIT 1
+    """)
     suspend fun getFirstAssessmentIdForChapter(chapterId: String): String?
 
-    @Query("SELECT derivedOpportunityId FROM derived_assessments WHERE chapterId = :chapterId LIMIT 1")
+    @Query("""
+        SELECT derivedOpportunityId FROM derived_assessments WHERE chapterId = :chapterId
+        UNION
+        SELECT bo.blueprintId FROM blueprint_objective bo 
+        INNER JOIN learning_objective lo ON bo.objectiveId = lo.objectiveId 
+        WHERE lo.chapterId = :chapterId
+        LIMIT 1
+    """)
     suspend fun getAssessmentIdForChapter(chapterId: String): String?
 
     @Query("SELECT * FROM derived_assessments WHERE derivedOpportunityId = :assessmentId")
