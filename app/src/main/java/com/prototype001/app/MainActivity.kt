@@ -31,6 +31,7 @@ import com.prototype001.app.ui.quiz.QuizUiState
 import com.prototype001.app.ui.quiz.QuizViewModel
 import com.prototype001.app.ui.setup.BookSelectionScreen
 import com.prototype001.app.ui.setup.ChapterScreen
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import dagger.hilt.android.AndroidEntryPoint
 import kotlinx.coroutines.launch
 import javax.inject.Inject
@@ -45,6 +46,7 @@ class MainActivity : ComponentActivity() {
     lateinit var prototypeRepository: PrototypeRepository
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        installSplashScreen()
         super.onCreate(savedInstanceState)
 
         lifecycleScope.launch {

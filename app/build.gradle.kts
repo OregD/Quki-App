@@ -47,9 +47,13 @@ dependencies {
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.material:material-icons-extended")
     implementation("androidx.compose.ui:ui-tooling-preview")
+    implementation("androidx.compose.ui:ui-text-google-fonts:1.6.2")
+    debugImplementation("androidx.compose.ui:ui-tooling")
 
     // Navigation
     implementation("androidx.navigation:navigation-compose:2.7.7")
+    // Splash Screen
+    implementation("androidx.core:core-splashscreen:1.0.1")
     // JSON Serialization for Room TypeConverters
     implementation("com.google.code.gson:gson:2.10.1")
 

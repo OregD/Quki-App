@@ -25,6 +25,8 @@ import com.prototype001.app.domain.model.AnswerData
 import com.prototype001.app.domain.model.Question
 import com.prototype001.app.domain.model.SourceEvidence
 import com.prototype001.app.domain.model.SourceEvidenceDetails
+import androidx.compose.ui.tooling.preview.Preview
+import com.prototype001.app.ui.core.AppTheme
 import com.prototype001.app.ui.core.GradeOneTypography
 import com.prototype001.app.ui.core.rememberSoundEffectManager
 
@@ -504,4 +506,44 @@ fun SourceEvidenceDialog(
             }
         }
     )
+}
+
+@Preview(showBackground = true)
+@Composable
+fun AnswerCardPreview() {
+    AppTheme {
+        Column(
+            modifier = Modifier.padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            AnswerCard(
+                label = "A",
+                text = "Kucing",
+                feedbackState = OptionFeedbackState.DEFAULT,
+                enabled = true,
+                onClick = {}
+            )
+            AnswerCard(
+                label = "B",
+                text = "Anjing",
+                feedbackState = OptionFeedbackState.SELECTED,
+                enabled = true,
+                onClick = {}
+            )
+            AnswerCard(
+                label = "C",
+                text = "Ayam",
+                feedbackState = OptionFeedbackState.CORRECT,
+                enabled = false,
+                onClick = {}
+            )
+            AnswerCard(
+                label = "D",
+                text = "Bebek",
+                feedbackState = OptionFeedbackState.INCORRECT,
+                enabled = false,
+                onClick = {}
+            )
+        }
+    }
 }

@@ -15,7 +15,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
+import androidx.compose.ui.tooling.preview.Preview
 import com.prototype001.app.domain.model.ChildProfile
+import com.prototype001.app.ui.core.AppTheme
 import com.prototype001.app.ui.core.GradeOneTypography
 import com.prototype001.app.ui.core.rememberSoundEffectManager
 
@@ -27,6 +29,21 @@ fun QukiHomeScreen(
     viewModel: QukiHomeViewModel = hiltViewModel()
 ) {
     val uiState by viewModel.uiState.collectAsState()
+    QukiHomeScreen(
+        uiState = uiState,
+        onNavigateToBooks = onNavigateToBooks,
+        onNavigateToKisiKisi = onNavigateToKisiKisi,
+        onNavigateToRemedial = onNavigateToRemedial
+    )
+}
+
+@Composable
+fun QukiHomeScreen(
+    uiState: QukiHomeUiState,
+    onNavigateToBooks: () -> Unit,
+    onNavigateToKisiKisi: () -> Unit,
+    onNavigateToRemedial: () -> Unit
+) {
     val soundManager = rememberSoundEffectManager()
     val scrollState = rememberScrollState()
 
@@ -297,5 +314,28 @@ fun QukiModeCard(
                 )
             }
         }
+    }
+}
+
+@Preview(showBackground = true)
+@Composable
+fun QukiHomeScreenPreview() {
+    AppTheme {
+        QukiHomeScreen(
+            uiState = QukiHomeUiState.Success(
+                ChildProfile(
+                    userId = "user_1",
+                    displayName = "Budi",
+                    avatarId = "👦",
+                    level = 1,
+                    xp = 100,
+                    points = 50,
+                    streakDays = 2
+                )
+            ),
+            onNavigateToBooks = {},
+            onNavigateToKisiKisi = {},
+            onNavigateToRemedial = {}
+        )
     }
 }

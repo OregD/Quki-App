@@ -14,7 +14,7 @@ class SoundEffectManager(private val view: View) {
     init {
         try {
             toneGenerator = ToneGenerator(AudioManager.STREAM_MUSIC, 70)
-        } catch (_: Exception) {
+        } catch (_: Throwable) {
             toneGenerator = null
         }
     }
